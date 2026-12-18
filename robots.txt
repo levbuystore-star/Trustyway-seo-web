@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Allow: /assets/images/
+
+Sitemap: https://www.trustwaymaintenance.com/sitemap.xml

@@ -1,0 +1,13 @@
+TRUSTWAY MAINTENANCE — PHONE NUMBER UPDATE GUIDE
+=================================================
+Aap jab chahein apna asli Chicago phone number sirf 1 file edit karke tamam 21 pages par update kar sakte hain:
+
+1. File open karein: assets/tw-config.js
+2. "(312) 555-0194" aur "tel:+13125550194" ki jagah apna naya number likhein:
+   Example:
+   window.TRUSTWAY_CONFIG = {
+     phoneDisplay: "(312) 888-1234",
+     phoneTel: "tel:+13128881234",
+     phoneSchema: "+1-312-888-1234"
+   };
+3. File save karein — website ke tamam 21 pages, Call Now buttons, header, footer aur AI modals automatically naya number show karenge!

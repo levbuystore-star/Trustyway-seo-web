@@ -1,0 +1,21 @@
+{
+  "name": "TrustWay Maintenance \u2014 24/7 Plumber in Chicago, IL",
+  "short_name": "TrustWay",
+  "description": "24/7 Licensed Residential & Commercial Plumbing Services in Chicago, Illinois. Call (312) 555-0194.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#003B5C",
+  "icons": [
+    {
+      "src": "image/logo1.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "image/logo2.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
